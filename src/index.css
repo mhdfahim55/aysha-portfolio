@@ -1,0 +1,95 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+:root {
+  /* Design variables */
+  --color-primary: #55483F;
+  --color-secondary: #EEE9E5;
+  --color-accent: #A39486;
+
+  /* Layout */
+  --container-width: 1200px;
+  --section-spacing: 100px;
+}
+
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* HTML Settings */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 30px;
+}
+
+
+/* Body Settings */
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--color-secondary);
+  color: var(--color-primary);
+  font-family: 'DM Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  /* Typography */
+h1,
+h2,
+h3
+ {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+  color: var(--color-primary);
+}
+p {
+  line-height: 1.8;
+}
+}
+
+/* Images */
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  font: inherit;
+}
+
+/* Reusable Container */
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin-inline: auto;
+  padding-inline: 24px;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .container {
+    padding-inline: 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .container {
+    padding-inline: 16px;
+  }
+}
+
+.section {
+  padding-block: var(--section-spacing);
+}
+
